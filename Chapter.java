@@ -8,7 +8,7 @@ public class Chapter {
     private String title;
     private String description;
     private List<Topic> topics;
-    private List<String> keyConc epts;
+    private List<String> keyConcepts;
     private List<PracticeExercise> exercises;
     private boolean unlocked;
     
